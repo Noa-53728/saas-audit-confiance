@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+httpx
+beautifulsoup4
+python-multipart
+pydantic
+psycopg2-binary
+sqlalchemy
+alembic
+python-dotenv
+pyjwt
+jinja2
+requests
+pytest
+httpx
